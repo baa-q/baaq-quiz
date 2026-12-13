@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff8d9"><title>B A A Q 퀴즈</title><meta name="description" content="카드 그림을 보고 포켓몬 이름을 맞혀 보세요."><link rel="stylesheet" href="./style.css"><script src="./data.js?v=2" defer></script><script src="./pings.js?v=4" defer></script><script src="./princesses.js?v=2" defer></script><script src="./cartoons.js?v=2" defer></script><script src="./voice.js" defer></script><script src="./ping-voice.js" defer></script><script src="./princess-voice.js" defer></script><script src="./cartoon-voice.js" defer></script><script src="./extra-poke-voice.js?v=2" defer></script><script src="./extra-cast-voice.js?v=2" defer></script><script src="./season-ping-voice.js?v=3" defer></script><script src="./legend-ping-voice.js?v=4" defer></script><script src="./game.js?v=4" defer></script></head>
+<body>
+<main class="layout">
+<header class="top"><button class="wordmark" id="home" aria-label="메인으로" type="button"><span class="logo" aria-hidden="true">✦</span><strong>B A A Q <span>퀴즈</span></strong></button><button id="sound" class="small sound" type="button" aria-pressed="true">🔊 소리 켜짐</button></header>
+<div class="mast"><p class="eyebrow" id="category">PICTURE QUIZ</p><h1 id="headline" tabindex="-1">무슨 퀴즈를 할까<span>?</span></h1><p id="subtitle">좋아하는 친구를 고르고, 카드 속 이름을 맞혀 보세요.</p></div>
+<section class="mode-grid" id="menu" aria-label="퀴즈 고르기">
+ <button class="mode pokemon" id="start-pokemon" type="button"><span class="mode-text"><span>그림 카드 퀴즈</span><strong>포켓몬</strong><small>퀴즈 시작</small></span><img src="./art/25.webp" alt=""></button>
+ <button class="mode ping" id="start-ping" type="button"><span class="mode-text"><span>그림 카드 퀴즈</span><strong>캐치! 티니핑</strong><small>퀴즈 시작</small></span><img src="./art/ping-heart.webp" alt=""></button>
+ <button class="mode princess" id="start-princess" type="button"><span class="mode-text"><span>그림 카드 퀴즈</span><strong>애니 친구들</strong><small>디즈니 공주와 만화 친구들</small></span><img src="./art/disney-cinderella.webp" alt=""></button>
+</section>
+<section id="play" class="game" aria-label="그림 카드 이름 퀴즈" hidden>
+ <div class="card-side">
+  <div class="card" id="card"><header><span>✦ 그림 카드</span><span id="card-num">01</span></header>
+   <div class="picture"><span class="orbit"></span><span class="spark s1">✦</span><span class="spark s2">+</span><span class="spark s3">✧</span><img id="pokemon" alt="이름을 맞힐 포켓몬 그림" draggable="false"></div>
+   <div class="card-caption" id="caption">이름을 맞혀 보세요</div>
+  </div>
+ </div>
+ <div class="control">
+  <div class="stats"><div><span>문제</span><strong id="progress">1 / 10</strong></div><div><span>혼자 맞힘</span><strong id="score">0</strong></div></div>
+  <div class="bar" aria-hidden="true" id="bar"></div>
+  <div class="choices" id="choices" aria-label="이름 보기"></div>
+  <p id="message" class="message" role="status">정답이라고 생각하는 이름을 골라요.</p>
+  <div class="actions"><button id="hint" class="small">힌트 보기</button><button id="next" class="primary" hidden>다음 카드</button></div>
+ </div>
+</section>
+<section class="summary" id="summary" hidden><p class="eyebrow">ROUND COMPLETE</p><h2>한 판 끝!</h2><p id="final-score"></p><div class="summary-actions"><button id="replay" class="primary">새 카드로 다시 하기</button><button id="choose-mode" class="small">다른 퀴즈 고르기</button></div></section>
+<audio id="name-voice" preload="none" hidden></audio>
+<footer><span>비공식 팬 퀴즈 · 각 캐릭터와 그림의 권리는 각 권리자에게 있습니다.</span><a href="https://github.com/PokeAPI/sprites">포켓몬 그림: PokéAPI</a><a href="https://www.samg.net/ko/content/4">티니핑 그림: SAMG</a><a href="https://soulbrain.biz/%ED%8B%B0%EB%8B%88%ED%95%91-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%9D%B4%EB%A6%84-%EC%B4%9D%EC%A0%95%EB%A6%AC/">추가 티니핑 그림 자료</a><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=393320326">6기 캐릭터: 출판사 미리보기</a><a href="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/76/10/88/76108848-c471-22e2-fa98-85caa2414c3a/888272130720.jpg/1400x1400bb.jpg">4기 레전드 그림: 음반 표지</a><a href="https://catchteeniepin.fandom.com/wiki/Auroraping">오로라핑 그림 자료</a><a href="https://princess.disney.com/">디즈니 공주 그림: Disney</a><span>다른 캐릭터 그림은 각 작품의 공식 소개 자료를 사용했습니다.</span></footer>
+</main>
+</body></html>
